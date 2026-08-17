@@ -1,0 +1,6 @@
+pandas
+numpy
+matplotlib
+altair
+transliterate
+matplotlib-venn
